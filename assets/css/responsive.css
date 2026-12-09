@@ -10,7 +10,7 @@
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
 
-@media (max-width: 820px) {
+@media (max-width: 1100px) {
   :root { --sp-8: 72px; }
 
   .nav { display: none; }
@@ -179,4 +179,46 @@
 @media (max-height: 560px) and (orientation: landscape) {
   .hero { min-height: 130svh; }
   .scroll-indicator { display: none; }
+}
+
+
+/* Viewport safety: prevent desktop-width canvas and horizontal page drift. */
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+@media (max-width: 1100px) {
+  #main, main, .hero, .ribbon, .section, .site-header {
+    width: 100%;
+    max-width: 100%;
+  }
+  .container {
+    width: 100%;
+    max-width: 100%;
+    margin-inline: auto;
+  }
+  .hero-bg, .hero-overlay {
+    inset: 0;
+    width: 100%;
+    max-width: 100%;
+  }
+  .about-grid, .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .about-copy, .about-media, .footer-grid > * {
+    min-width: 0;
+    width: 100%;
+  }
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .product-card, .mini-card {
+    min-width: 0;
+  }
+}
+@media (max-width: 560px) {
+  .product-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
