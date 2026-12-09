@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="MENUVERSE">
+  <defs>
+    <linearGradient id="mvG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E8893F"/>
+      <stop offset="1" stop-color="#B85C22"/>
+    </linearGradient>
+  </defs>
+  <circle cx="48" cy="48" r="46" fill="url(#mvG)"/>
+  <path d="M30 67 V34 L48 52 L66 34 V67" fill="none" stroke="#F6EFE3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="71" cy="25" r="5" fill="#F6EFE3"/>
+</svg>

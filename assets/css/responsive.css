@@ -1,0 +1,128 @@
+/* ==========================================================================
+   MENUVERSE — responsive.css
+   Breakpoints: ≤1024 tablet, ≤820 large phones, ≤560 phones
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .about-grid { grid-template-columns: 1fr; }
+  .about-media img { aspect-ratio: 16 / 10; }
+  .modal-sheet { grid-template-columns: 1fr 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 820px) {
+  :root { --sp-8: 72px; }
+
+  /* header goes compact: hide inline nav, show burger */
+  .nav { display: none; }
+  .nav-burger { display: grid; }
+  .header-inner { justify-content: space-between; }
+  .btn--call span { display: none; }
+  .btn--call { padding: 12px; border-radius: 50%; width: 42px; height: 42px; justify-content: center; }
+
+  /* hero */
+  .hero-content { padding-bottom: 96px; }
+  .hero-title { font-size: clamp(2.2rem, 9vw, 3.2rem); }
+  .hero-sub { font-size: 0.94rem; }
+  .scroll-text { display: none; }
+
+  /* category carousel */
+  .cat-stage { height: clamp(240px, 52vw, 320px); }
+  .cat-card { width: clamp(200px, 62vw, 280px); }
+  .cat-btn { width: 44px; height: 44px; top: auto; bottom: -6px; transform: none; }
+  .cat-btn:active { transform: scale(0.92); }
+  .cat-btn--prev { inset-inline-start: 18%; }
+  .cat-btn--next { inset-inline-end: 18%; }
+  .cat-desc { display: none; }
+  .cat-name { font-size: 1.18rem; }
+  .cat-footer { margin-top: 44px; }
+
+  /* menu */
+  .section-head { flex-direction: column; gap: 10px; }
+  .section-index { top: 0; }
+  .product-grid { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+  .product-card.featured { grid-column: span 2; }
+  .menu-toolbar { gap: 10px; }
+
+  /* modal: bottom sheet */
+  .modal-sheet {
+    inset: auto 0 0 0;
+    transform: translateY(6%);
+    width: 100%;
+    max-height: 90svh;
+    border-radius: var(--r-xl) var(--r-xl) 0 0;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+    border-inline: 0;
+    border-bottom: 0;
+  }
+  .modal-root.is-open .modal-sheet { transform: translateY(0); }
+  .modal-media { min-height: 0; height: min(46vw, 300px); }
+  .modal-media::after {
+    background: linear-gradient(to top, rgba(16, 14, 11, 0.9), transparent 55%);
+  }
+  .modal-handle {
+    display: block;
+    position: absolute;
+    top: 10px; inset-inline-start: 50%;
+    transform: translateX(50%);
+    width: 44px; height: 4.5px;
+    border-radius: 99px;
+    background: rgba(241, 234, 224, 0.35);
+    z-index: 5;
+    cursor: grab;
+  }
+  .modal-close { top: 18px; }
+  .modal-body { padding: 20px 20px 22px; }
+  .modal-body > .modal-name { font-size: 1.28rem; }
+  .modal-body { gap: 11px; }
+
+  /* about */
+  .about-badge { inset-inline-start: 12px; bottom: 12px; }
+
+  /* footer */
+  .footer-grid { grid-template-columns: 1fr; gap: 30px; padding-block: var(--sp-6); }
+  .footer-bottom { justify-content: center; text-align: center; }
+
+  /* strips: tighter */
+  .mini-card { flex-basis: 208px; }
+}
+
+@media (max-width: 560px) {
+  .container { padding-inline: 16px; }
+
+  .hero-eyebrow { font-size: 0.74rem; padding: 8px 14px; }
+  .hero-meta .chip:nth-child(n+3) { display: none; }
+  .hero-actions .btn { flex: 1 1 auto; justify-content: center; }
+
+  .product-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .card-body { padding: 12px 13px 14px; }
+  .card-name { font-size: 0.94rem; }
+  .card-desc { font-size: 0.74rem; -webkit-line-clamp: 2; min-height: calc(1.85em * 2); }
+  .price-now { font-size: 0.92rem; }
+  .price-old { display: none; }
+  .card-foot { flex-direction: column; align-items: flex-start; gap: 2px; }
+  .card-more { display: none; }
+  .badge { font-size: 0.6rem; padding: 4px 9px; }
+  .heart-btn { width: 33px; height: 33px; top: 9px; inset-inline-end: 9px; }
+  .heart-btn svg { width: 14px; height: 14px; }
+  .card-badges { top: 9px; inset-inline-start: 9px; }
+
+  .search-field { flex-basis: 100%; max-width: none; }
+  .fav-toggle { flex: 1; justify-content: center; }
+
+  .cat-card { width: 74vw; }
+  .cat-stage { height: 62vw; min-height: 220px; }
+
+  .modal-body { padding: 18px 16px 18px; }
+  .modal-foot { flex-wrap: wrap; }
+  .modal-price strong { font-size: 1.3rem; }
+
+  .back-top { width: 44px; height: 44px; bottom: 18px; inset-inline-end: 16px; }
+}
+
+/* short landscape phones: keep hero calm */
+@media (max-height: 560px) and (orientation: landscape) {
+  .hero { min-height: 130svh; }
+  .scroll-indicator { display: none; }
+}

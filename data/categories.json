@@ -1,0 +1,37 @@
+[
+  {
+    "id": "burgers",
+    "name": "برگرها",
+    "description": "دست‌ساز با گوشت تازه‌ی روز و نان بریوش خانگی",
+    "image": "assets/images/categories/burgers.jpg",
+    "order": 1
+  },
+  {
+    "id": "pizzas",
+    "name": "پیتزاها",
+    "description": "خمیر ایتالیایی و پخت روی سنگ داغ",
+    "image": "assets/images/categories/pizzas.jpg",
+    "order": 2
+  },
+  {
+    "id": "appetizers",
+    "name": "پیش‌غذاها",
+    "description": "برای شروعِ دلنشینِ میز شما",
+    "image": "assets/images/categories/appetizers.jpg",
+    "order": 3
+  },
+  {
+    "id": "drinks",
+    "name": "نوشیدنی‌ها",
+    "description": "از قهوه‌ی سرد تا لیمونادهای تازه",
+    "image": "assets/images/categories/drinks.jpg",
+    "order": 4
+  },
+  {
+    "id": "desserts",
+    "name": "دسرها",
+    "description": "پایان‌بندیِ شیرین یک تجربه‌ی کامل",
+    "image": "assets/images/categories/desserts.jpg",
+    "order": 5
+  }
+]

@@ -1,0 +1,113 @@
+/* ==========================================================================
+   MENUVERSE — animations.css
+   Keyframes & motion primitives
+   ========================================================================== */
+
+/* --- loader --- */
+@keyframes loaderPulse {
+  0%, 100% { transform: scale(1); filter: drop-shadow(0 0 0 rgba(var(--accent-rgb), 0)); }
+  50% { transform: scale(1.09); filter: drop-shadow(0 6px 26px rgba(var(--accent-rgb), 0.45)); }
+}
+@keyframes loaderSlide {
+  to { inset-inline-start: 110%; }
+}
+
+/* --- hero --- */
+@keyframes heroKen {
+  from { transform: scale(1.12) translateY(0); }
+  to   { transform: scale(1.03) translateY(-1.5%); }
+}
+@keyframes dotPulse {
+  0%   { box-shadow: 0 0 0 0 rgba(var(--amber-rgb), 0.55); }
+  70%  { box-shadow: 0 0 0 9px rgba(var(--amber-rgb), 0); }
+  100% { box-shadow: 0 0 0 0 rgba(var(--amber-rgb), 0); }
+}
+@keyframes scrollDrop {
+  0%   { top: -14px; opacity: 0; }
+  25%  { opacity: 1; }
+  85%  { opacity: 1; }
+  100% { top: 44px; opacity: 0; }
+}
+
+/* --- ribbon --- */
+@keyframes ribbonMove {
+  from { transform: translateX(0); }
+  to   { transform: translateX(50%); } /* RTL: duplicated track slides naturally */
+}
+
+/* --- entrance --- */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(26px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(24px) scale(0.985); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* --- hero entrance (activated by body.is-ready) --- */
+.hero-anim { opacity: 0; }
+body.is-ready .hero-anim {
+  animation: fadeUp 0.95s var(--ease-out) both;
+  animation-delay: var(--d, 0s);
+}
+body.is-ready .hero-anim.zoom {
+  animation-name: fadeIn;
+  animation-duration: 1.4s;
+}
+
+/* --- cards / micro interactions --- */
+@keyframes heartPop {
+  0% { transform: scale(0.6); }
+  55% { transform: scale(1.3); }
+  100% { transform: scale(1); }
+}
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to   { background-position: -200% 0; }
+}
+
+/* --- category active sweep (a thin accent line drawn under the section title) --- */
+.title-sweep {
+  position: relative;
+}
+.title-sweep::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  bottom: 4px;
+  height: 2px;
+  width: 100%;
+  transform: scaleX(0);
+  transform-origin: right;
+  background: linear-gradient(to left, var(--accent), var(--amber));
+  animation: sweepIn 0.7s var(--ease-out) both;
+}
+@keyframes sweepIn {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+/* --- modal sheet pulse for attention (modal badge) --- */
+@keyframes badgeIn {
+  from { opacity: 0; transform: translateY(-6px) scale(0.9); }
+  to   { opacity: 1; transform: none; }
+}
+.modal-badges .badge { animation: badgeIn 0.5s var(--ease-out) both; animation-delay: calc(var(--i, 0) * 70ms); }
+
+/* --- reduced motion: kill everything decorative, keep content visible --- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .hero-anim, [data-reveal] { opacity: 1 !important; transform: none !important; }
+  .hero-bg img { animation: none !important; transform: none !important; }
+  .ribbon-track { animation: none !important; }
+}

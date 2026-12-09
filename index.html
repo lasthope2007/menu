@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>منوورس — منوی دیجیتال رستوران</title>
+  <meta name="description" content="منوی دیجیتال رستوران منوورس؛ برگر دست‌ساز، پیتزای ایتالیایی، پیش‌غذا، نوشیدنی و دسر — تجربه‌ای تعاملی و مدرن برای انتخاب غذا.">
+  <meta name="theme-color" content="#0A0908">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="منوورس — منوی دیجیتال رستوران">
+  <meta property="og:description" content="تجربه‌ای تعاملی برای انتخاب غذا؛ برگر، پیتزا، پیش‌غذا، نوشیدنی و دسر.">
+  <meta property="og:image" content="assets/images/hero/hero-main.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+  <!-- loading veil -->
+  <div class="loader-veil" id="loaderVeil">
+    <div class="loader-inner">
+      <img class="loader-logo" src="assets/images/logo/logo.svg" alt="لوگوی منوورس">
+      <div class="loader-name">منوورس<small class="latin">MENUVERSE</small></div>
+      <div class="loader-bar" aria-hidden="true"></div>
+      <p class="loader-text" id="loaderText">در حال آماده‌سازی منو…</p>
+    </div>
+  </div>
+
+  <!-- header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="بازگشت به ابتدای صفحه">
+        <img id="brandLogo" src="assets/images/logo/logo.svg" alt="لوگوی منوورس" width="42" height="42">
+        <span class="brand-names">
+          <strong id="brandName">منوورس</strong>
+          <small id="brandLatin" class="latin">MENUVERSE</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="ناوبری اصلی">
+        <a href="#categories" data-nav aria-current="false">دسته‌بندی‌ها</a>
+        <a href="#menu" data-nav aria-current="false">منو</a>
+        <a href="#signature" data-nav aria-current="false">پرفروش‌ها</a>
+        <a href="#about" data-nav aria-current="false">درباره ما</a>
+        <a href="#contact" data-nav aria-current="false">تماس</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn--call" id="headerCallBtn" href="tel:+982122334455" aria-label="تماس تلفنی با رستوران">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+          <span>تماس و رزرو</span>
+        </a>
+        <button class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="mobilePanel" aria-label="باز کردن منوی ناوبری">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- mobile nav panel -->
+  <nav class="mobile-panel" id="mobilePanel" aria-label="ناوبری موبایل">
+    <a href="#categories">دسته‌بندی‌ها</a>
+    <a href="#menu">منو</a>
+    <a href="#signature">پرفروش‌ها و امضای سرآشپز</a>
+    <a href="#about">درباره ما</a>
+    <a href="#contact">تماس و مسیریابی</a>
+  </nav>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <img src="assets/images/hero/hero-main.jpg" alt="آتش زغال و گریل رستوران منوورس" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <p class="hero-eyebrow hero-anim" style="--d:.15s">
+          <span class="hero-dot" aria-hidden="true"></span>
+          <span id="heroTagline">منوی دیجیتال رستوران</span>
+        </p>
+        <h1 class="hero-title hero-anim" id="heroTitle" style="--d:.3s">جایی که طعم، روایت می‌شود</h1>
+        <p class="hero-sub hero-anim" id="heroSub" style="--d:.45s"></p>
+        <div class="hero-actions hero-anim" style="--d:.6s">
+          <a href="#menu" class="btn btn--primary">
+            کاوش در منو
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-7-7 7 7 7"/></svg>
+          </a>
+          <a href="#contact" class="btn btn--ghost">تماس و مسیریابی</a>
+        </div>
+        <div class="hero-meta hero-anim" id="heroMeta" style="--d:.75s"></div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <span class="scroll-line"></span>
+        <span class="scroll-text">اسکرول کنید</span>
+      </div>
+    </section>
+
+    <!-- ribbon -->
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track" id="ribbonTrack">
+        <span>پخت با آتش زغال <i>◆</i> مواد تازه‌ی روزانه <i>◆</i> سس‌های خانگی <i>◆</i> نان بریوش دست‌ساز <i>◆</i> دسرهای امضادار <i>◆</i> قهوه‌ی تخصصی <i>◆</i></span>
+      </div>
+    </div>
+
+    <!-- ================= CATEGORIES (3D carousel) ================= -->
+    <section class="section" id="categories">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-index">۰۱</span>
+          <div>
+            <h2 class="section-title">دسته‌بندی‌ها</h2>
+            <p class="section-note">دسته‌ی دلخواهتان را بکشید یا انتخاب کنید تا منو تغییر کند.</p>
+          </div>
+        </header>
+
+        <div class="cat-wrap" data-reveal style="--rd:.1s">
+          <button class="cat-btn cat-btn--prev" id="catPrev" aria-label="دسته‌ی قبلی">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+          <div class="cat-stage" id="catStage" tabindex="0" role="tablist"
+               aria-label="دسته‌بندی‌های منو — با کلیدهای جهت‌دار جابه‌جا شوید">
+            <div class="cat-track" id="catTrack"></div>
+          </div>
+          <button class="cat-btn cat-btn--next" id="catNext" aria-label="دسته‌ی بعدی">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+        </div>
+
+        <div class="cat-footer" data-reveal style="--rd:.15s">
+          <div class="cat-counter" id="catCounter" aria-live="polite"><b>۱</b> / ۵</div>
+          <div class="cat-progress" aria-hidden="true"><i id="catProgressFill"></i></div>
+        </div>
+        <p class="cat-hint">برای مرور، کارت‌ها را با انگشت یا موس بکشید — یا با کلیدهای جهت‌دار حرکت کنید.</p>
+      </div>
+    </section>
+
+    <!-- ================= MENU ================= -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-index">۰۲</span>
+          <div>
+            <h2 class="section-title" id="menuTitle">منو</h2>
+            <p class="section-note" id="menuNote">دسته‌بندی را از کارت‌های بالا انتخاب کنید.</p>
+          </div>
+        </header>
+
+        <div class="menu-toolbar" data-reveal style="--rd:.05s">
+          <label class="search-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input id="searchInput" type="search" placeholder="جستجو در کل منو…" aria-label="جستجوی محصولات منو" autocomplete="off">
+          </label>
+          <button class="fav-toggle" id="favToggle" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            علاقه‌مندی‌ها
+            <span class="fav-count" id="favCount" hidden>۰</span>
+          </button>
+        </div>
+
+        <p class="results-info" id="resultsInfo" role="status" aria-live="polite"></p>
+
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/><path d="M8.5 11h5"/></svg>
+          <h3 id="emptyTitle">چیزی پیدا نشد</h3>
+          <p id="emptySub">عبارت دیگری را جستجو کنید.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SIGNATURE STRIPS ================= -->
+    <section class="section signature-section" id="signature">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-index">۰۳</span>
+          <div>
+            <h2 class="section-title">پرفروش‌ها و امضای سرآشپز</h2>
+            <p class="section-note">انتخاب مشتری‌ها و لحظه‌های امضای آشپزخانه‌ی ما.</p>
+          </div>
+        </header>
+
+        <h3 class="strip-title" data-reveal><i aria-hidden="true"></i>پرفروش‌های منوورس <small>محبوب‌ترین‌ها طبق انتخاب مشتری‌ها</small></h3>
+        <div class="strip" id="bestsellerStrip" data-reveal style="--rd:.08s"></div>
+
+        <h3 class="strip-title" data-reveal style="margin-top:36px"><i aria-hidden="true"></i>امضای سرآشپز <small>پیشنهاد ویژه‌ی سرآشپز منوورس</small></h3>
+        <div class="strip" id="chefStrip" data-reveal style="--rd:.12s"></div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-index">۰۴</span>
+          <div>
+            <h2 class="section-title" id="aboutTitle">داستان ما</h2>
+          </div>
+        </header>
+        <div class="about-grid">
+          <div class="about-media" data-reveal>
+            <img src="assets/images/hero/interior.jpg" alt="فضای داخلی رستوران منوورس" loading="lazy" decoding="async">
+            <div class="about-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.6 6.2L21 9l-4.9 4.4L17.5 20 12 16.6 6.5 20l1.4-6.6L3 9l6.4-.8z"/></svg>
+              محبوب‌ترین منوی محله — امتیاز ۴٫۸ از ۵
+            </div>
+          </div>
+          <div class="about-copy" data-reveal style="--rd:.1s">
+            <p id="aboutText"></p>
+            <ul class="about-features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-.38-.07-.75-.2-1.1L8.5 14.5zM12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z" transform="rotate(45 12 12)" style="display:none"/><circle cx="12" cy="12" r="9"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/></svg>
+                <div class="about-feature-text"><b>مواد تازه‌ی روزانه</b><span>سبزیجات و گوشت، هر صبح از بازار انتخاب می‌شود</span></div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-2.8 7-7 0-3-2-5.5-3.5-7.5C14 5.5 13 4 13 2c-3 2-5.5 5-5.5 8 0 1.2.3 2 .7 2.7C6.5 11.9 6 10.8 6 9.6 4.7 11 5 13.7 5 15c0 4.2 3 7 7 7z"/></svg>
+                <div class="about-feature-text"><b>پخت با آتش زغال</b><span>طعم دودی و اصیل در هر برگر و استیک</span></div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 13.9V4a1 1 0 0 1 2 0v6.4a1 1 0 0 0 2 0V4a1 1 0 0 1 2 0v9.9M6 13.9c-1.2.6-2 1.8-2 3.2V21h8v-3.9a3.4 3.4 0 0 0-2-3.2M16 4c-1.7 1.4-3 4-3 7 0 1.7.7 2.6 2 3v7h4v-7c1.3-.4 2-1.3 2-3 0-3-1.3-5.6-3-7-.7.4-2 1-2 0z"/></svg>
+                <div class="about-feature-text"><b>دسر و قهوه‌ی امضادار</b><span>از آشپزخانه و بار خودمان، بدون واسطه</span></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER / CONTACT ================= -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <img id="footerLogo" src="assets/images/logo/logo.svg" alt="لوگوی منوورس" width="42" height="42">
+          <span class="brand-names">
+            <strong id="footerBrandName">منوورس</strong>
+            <small id="footerBrandLatin" class="latin">MENUVERSE</small>
+          </span>
+        </div>
+        <p id="footerDesc"></p>
+        <a class="btn btn--ghost" id="instagramLink" href="https://instagram.com/menuverse.demo" target="_blank" rel="noopener" style="margin-top:18px">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"/></svg>
+          ما را در اینستاگرام دنبال کنید
+        </a>
+      </div>
+
+      <div>
+        <h3 class="footer-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
+          ساعات کاری
+        </h3>
+        <div class="hours-list" id="hoursList"></div>
+      </div>
+
+      <div>
+        <h3 class="footer-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          تماس و مسیریابی
+        </h3>
+        <p class="footer-address">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span id="addressText"></span>
+        </p>
+        <div class="contact-actions">
+          <a class="btn btn--ghost" id="footerCallBtn" href="tel:+982122334455">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+            تماس تلفنی
+          </a>
+          <a class="btn btn--ghost" id="footerMapBtn" href="https://www.google.com/maps" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l19-8-8 19-2.5-8.5z"/></svg>
+            مسیریابی با گوگل‌مپ
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px">
+        <span>© ۱۴۰۴ رستوران منوورس — تمامی حقوق محفوظ است.</span>
+        <span>منوی دیجیتال ساخته‌شده با <a href="#hero" style="font-weight:800">MENUVERSE</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- floating UI -->
+  <button class="back-top" id="backTop" aria-label="بازگشت به بالای صفحه">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-7 7 7-7 7 7"/></svg>
+  </button>
+
+  <!-- product modal -->
+  <div class="modal-root" id="modalRoot" hidden>
+    <div class="modal-backdrop" id="modalBackdrop" data-close-modal></div>
+    <div class="modal-sheet" id="modalSheet" role="dialog" aria-modal="true" aria-labelledby="modalName">
+      <div class="modal-handle" id="modalHandle" aria-hidden="true"></div>
+      <button class="modal-close" id="modalClose" aria-label="بستن جزئیات محصول">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <figure class="modal-media" id="modalMedia">
+        <img id="modalImg" src="" alt="">
+        <div class="modal-badges" id="modalBadges"></div>
+      </figure>
+      <div class="modal-body">
+        <h3 class="modal-name" id="modalName"></h3>
+        <p class="modal-latin latin" id="modalLatin"></p>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-meta" id="modalMeta"></div>
+        <div class="modal-ingredients" id="modalIngredientsWrap">
+          <h4>ترکیبات</h4>
+          <div class="chip-row" id="modalIngredients"></div>
+        </div>
+        <div class="modal-foot">
+          <div class="modal-price">
+            <s id="modalPriceOld"></s>
+            <strong id="modalPrice"></strong>
+            <span>قیمت به تومان</span>
+          </div>
+          <button class="heart-btn heart-btn--lg" id="modalFav" aria-pressed="false" aria-label="افزودن به علاقه‌مندی‌ها">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
