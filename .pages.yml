@@ -1,0 +1,165 @@
+media:
+  input: assets/images
+  output: assets/images
+
+content:
+  - name: restaurant
+    label: تنظیمات رستوران
+    type: file
+    path: data/restaurant.json
+    fields:
+      - name: name
+        label: نام رستوران
+        type: string
+      - name: latinName
+        label: نام لاتین
+        type: string
+      - name: logo
+        label: لوگو
+        type: image
+      - name: tagline
+        label: شعار کوتاه
+        type: string
+      - name: heroTitle
+        label: تیتر اصلی
+        type: string
+      - name: heroSub
+        label: توضیح صفحه اصلی
+        type: text
+      - name: aboutTitle
+        label: عنوان درباره ما
+        type: string
+      - name: aboutText
+        label: متن درباره ما
+        type: text
+      - name: phone
+        label: تلفن
+        type: string
+      - name: instagram
+        label: لینک اینستاگرام
+        type: string
+      - name: address
+        label: آدرس
+        type: text
+      - name: lat
+        label: عرض جغرافیایی
+        type: number
+      - name: lng
+        label: طول جغرافیایی
+        type: number
+      - name: hours
+        label: ساعات کاری
+        type: object
+        list: true
+        fields:
+          - name: days
+            label: روزها
+            type: string
+          - name: time
+            label: ساعت
+            type: string
+      - name: theme
+        label: رنگ‌بندی
+        type: object
+        fields:
+          - name: accent
+            label: رنگ اصلی
+            type: string
+          - name: amber
+            label: رنگ مکمل
+            type: string
+
+  - name: categories
+    label: دسته‌بندی‌ها
+    type: file
+    path: data/categories.json
+    list: true
+    fields:
+      - name: id
+        label: شناسه انگلیسی
+        type: string
+        required: true
+      - name: name
+        label: نام دسته
+        type: string
+        required: true
+      - name: description
+        label: توضیحات
+        type: text
+      - name: image
+        label: تصویر دسته
+        type: image
+      - name: order
+        label: ترتیب نمایش
+        type: number
+
+  - name: products
+    label: محصولات منو
+    type: file
+    path: data/products.json
+    list: true
+    fields:
+      - name: id
+        label: شناسه انگلیسی
+        type: string
+        required: true
+      - name: category
+        label: دسته‌بندی
+        type: select
+        options:
+          values:
+            - burgers
+            - pizzas
+            - appetizers
+            - drinks
+            - desserts
+      - name: name
+        label: نام محصول
+        type: string
+        required: true
+      - name: latinName
+        label: نام لاتین
+        type: string
+      - name: description
+        label: توضیحات
+        type: text
+      - name: price
+        label: قیمت (تومان)
+        type: number
+      - name: salePrice
+        label: قیمت با تخفیف (تومان)
+        type: number
+      - name: image
+        label: تصویر محصول
+        type: image
+      - name: badges
+        label: برچسب‌ها
+        type: select
+        list: true
+        options:
+          values:
+            - bestseller
+            - new
+            - chef
+      - name: available
+        label: موجود است؟
+        type: boolean
+      - name: ingredients
+        label: ترکیبات
+        type: string
+        list: true
+      - name: prepTime
+        label: زمان آماده‌سازی (دقیقه)
+        type: number
+      - name: featured
+        label: پیشنهاد سرآشپز
+        type: boolean
+
+actions:
+  - name: deploy
+    label: بازنشر سایت
+    workflow: deploy.yml
+
+settings:
+  content:
+    merge: true
