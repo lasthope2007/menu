@@ -5,6 +5,11 @@ on:
     branches:
       - main
   workflow_dispatch:
+    inputs:
+      payload:
+        description: Pages CMS context as JSON
+        required: true
+        type: string
 
 permissions:
   contents: read
